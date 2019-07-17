@@ -7,18 +7,18 @@
 `@RequestParam(required=flase, defaultValue="")`  
     - Http쿼리(?name=Minho)를 통해 요청할 수 있다.
 
-'@Data'
+`@Data`  
     - 접근자, 설정자, toString(), equals(), hashCode() 등 모든 필수 필드에 대한 생성자를 생성한다.
 
-'@Document'
+`@Document`  
     - 이 클래스를 몽고 DB 데이터 저장소에 저장하기에 적합한 것으로 지정한다.
 
-'@Id'
+`@Id`  
     - 몽고 도큐먼트의 기본 키라는 것을 나타낸다.
 
-'@Configuration'
+`@Configuration`  
     - 해당 클래스가 Bean의 소스라는 것을 표시한다.
 
-'@Bean'
+`@Bean`  
     - init()의 리턴 값이 스프링 빈이라는 것을 나타낸다. (ex CommandLineRunner(스프링 부트의 유틸리티 클래스))
 
