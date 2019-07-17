@@ -22,3 +22,8 @@
 `@Bean`  
     - init()의 리턴 값이 스프링 빈이라는 것을 나타낸다. (ex CommandLineRunner(스프링 부트의 유틸리티 클래스))
 
+`@RestController`  
+    - REST 컨트롤러라는 것을 나타낸다
+
+`@Autowired`  
+    - 생성자 주입은 Repository의 사본으로 자동으로 로드하는데 사용된다. 스프링에서 생성자 호출이 하나만 있는 경우에는 @Autowired 어노테이션을 포함할 필요가 없다.
