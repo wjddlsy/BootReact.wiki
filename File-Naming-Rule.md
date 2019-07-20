@@ -1,2 +1,2 @@
 `MarkDown`  
-- File Name: Ch{chapter number}_{chapter name} ex) Ch1_자바로-빠른-시작
+- File Name: Chapter{chapter_number}.md ex) Chatper1.md ( 한글 깨져보여서 한글은 파일명에 안쓰는걸로 ) 
